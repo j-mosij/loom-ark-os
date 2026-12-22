@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+loom-work*/
+*.sqlite
+.env
+.idea/
+.vscode/
+*.pem
+*.key
+secrets/
+dist/
+*.egg-info/

@@ -1,0 +1,21 @@
+[project]
+name = "loom-os"
+version = "0.1.0"
+description = "Loom OS — Ark node weaves browserless vehicles with Kagome lattices, ML-KEM vaults, and qurl"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+pqc = ["liboqs-python", "cryptography"]
+quantum = ["qiskit[visualization]", "matplotlib"]
+all = ["liboqs-python", "cryptography", "qiskit[visualization]", "matplotlib"]
+
+[project.scripts]
+loom-os = "loom_os.__main__:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["loom_os*"]
